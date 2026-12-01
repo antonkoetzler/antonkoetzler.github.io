@@ -151,6 +151,8 @@ function MainScreenBodyProjectsSection() {
           <div className="flex w-full flex-row gap-2">
             <input
               type="text"
+              id="projects-search"
+              name="projects-search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder={t('projectsSearchPlaceholder')}
